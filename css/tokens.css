@@ -1,0 +1,69 @@
+/* ==========================================================================
+   OPR PREMIUM AI — Design Tokens & Editorial Palette
+   Identiti Visual Rasmi: Biru Tua, Oren, Putih, Sentuhan Emas
+   ========================================================================== */
+
+:root {
+  /* Brand Colors */
+  --navy-950: #081629;
+  --navy-900: #0F2747;
+  --navy-800: #163763;
+  --navy-700: #1E4B85;
+  --navy-100: #E8EFF8;
+  --navy-50:  #F3F7FC;
+
+  --orange-700: #C2520B;
+  --orange-600: #E86A17;
+  --orange-500: #F47C2C;
+  --orange-100: #FDECE0;
+  --orange-50:  #FFF6F0;
+
+  --gold-700: #9C7219;
+  --gold-600: #C99A2E;
+  --gold-400: #E0B852;
+  --gold-100: #FBF4E1;
+
+  /* Neutrals */
+  --white: #FFFFFF;
+  --bg-page: #F5F7FB;
+  --bg-subtle: #EDF1F7;
+  --border-light: #DCE3EE;
+  --border-strong: #C2CEDF;
+
+  --text-primary: #102036;
+  --text-secondary: #43556F;
+  --text-muted: #6C7D96;
+
+  /* Semantic Status */
+  --success-700: #116645;
+  --success-600: #16875B;
+  --success-100: #E3F6EE;
+  --warning-700: #9A5804;
+  --warning-600: #D97706;
+  --warning-100: #FEF3C7;
+  --danger-700: #A51D2D;
+  --danger-600: #DC2626;
+  --danger-100: #FEE2E2;
+
+  /* Typography */
+  --font-sans: "Segoe UI", "Inter", system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  --font-serif: Georgia, "Cambria", "Times New Roman", serif;
+  --font-mono: "Cascadia Code", "Consolas", ui-monospace, monospace;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(15, 39, 71, 0.05);
+  --shadow-sm: 0 2px 6px rgba(15, 39, 71, 0.07), 0 1px 2px rgba(15, 39, 71, 0.04);
+  --shadow-md: 0 8px 24px rgba(15, 39, 71, 0.09), 0 2px 6px rgba(15, 39, 71, 0.05);
+  --shadow-lg: 0 18px 42px rgba(15, 39, 71, 0.14), 0 4px 12px rgba(15, 39, 71, 0.06);
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-pill: 999px;
+
+  /* Layout */
+  --max-width: 1280px;
+  --topbar-height: 68px;
+}
